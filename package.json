@@ -1,1 +1,7 @@
-{"description":"One joke about office life: a standup that outlasts an internship","license":"MIT","name":"office-one-liner-open","type":"module","version":"1.0.0"}
+{
+  "name": "office-one-liner-open",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT"
+}
